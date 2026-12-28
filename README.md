@@ -3,6 +3,7 @@
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/opf/openproject)
 ![GitHub branch checks state](https://img.shields.io/github/checks-status/opf/openproject/dev)
 [![Github Tests](https://github.com/opf/openproject/actions/workflows/test-core.yml/badge.svg?branch=dev)](https://github.com/opf/openproject/actions/workflows/test-core.yml)
+> **Fork plugin management:** The [OpenProject Slack plugin](plugins/openproject-slack/) is stored here as a source snapshot. See [plugin management](plugins/README.md) for provenance and status. Storage does not install or enable it.
 
 **We empower teams to achieve great things together for the good of society.**
 
